@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leben – Freiberg Science City</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="nav-logo-title">Freiberg Science City</span>
+      <span class="nav-logo-sub">Innovation aus Tradition</span>
+    </a>
+    <ul class="nav-menu">
+      <li><a href="vision.html"       class="nav-link">Vision</a></li>
+      <li><a href="wissenschaft.html" class="nav-link">Wissenschaft</a></li>
+      <li><a href="wirtschaft.html"   class="nav-link">Wirtschaft</a></li>
+      <li><a href="leben.html"        class="nav-link">Leben</a></li>
+      <li>
+        <a href="#" class="btn btn-primary" style="padding:.6rem 1.4rem; font-size:.8rem;">
+          Kontakt
+        </a>
+      </li>
+    </ul>
+    <button class="nav-burger" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== PAGE HERO ===== -->
+<header class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-turm" aria-hidden="true">
+    <svg viewBox="0 0 220 620" xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="foerderturm">
+      <rect x="22" y="588" width="176" height="18" rx="4"/>
+      <polygon points="100,92 24,588 56,588 114,128"/>
+      <polygon points="120,92 106,128 164,588 196,588"/>
+      <rect x="37" y="210" width="146" height="10" rx="3"/>
+      <rect x="52" y="314" width="116" height="10" rx="3"/>
+      <rect x="67" y="408" width="86"  height="9"  rx="3"/>
+      <circle cx="110" cy="42" r="40" fill="none" stroke="currentColor" stroke-width="9"/>
+      <circle cx="110" cy="42" r="8"/>
+      <line x1="110" y1="2"  x2="110" y2="82" stroke="currentColor" stroke-width="5.5"/>
+      <line x1="70"  y1="42" x2="150" y2="42" stroke="currentColor" stroke-width="5.5"/>
+    </svg>
+  </div>
+  <div class="page-hero-content container">
+    <nav class="page-breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Startseite</a>
+      <span>/</span>
+      <span style="color:rgba(255,255,255,0.6);">Leben</span>
+    </nav>
+    <h1 class="page-title">Freiberg.<br><em>Leben mit Qualität.</em></h1>
+    <p class="page-subtitle">
+      Modern, familiär und bezahlbar – Freiberg bietet all das, was eine
+      attraktive Stadt ausmacht: exzellente Infrastruktur, Natur vor der Tür
+      und eine pulsierende Studentenstadt-Atmosphäre.
+    </p>
+  </div>
+</header>
+
+<!-- ===== ÜBERBLICK-KARTEN ===== -->
+<section class="section">
+  <div class="container">
+    <header style="text-align:center; max-width:580px; margin: 0 auto 5rem;">
+      <p class="section-label centered reveal" style="margin-bottom:1.25rem;">Lebensqualität</p>
+      <h2 style="font-size:clamp(2rem,3.5vw,2.75rem); color:#fff;" class="reveal d1">
+        Vier gute Gründe,<br>in Freiberg zu leben
+      </h2>
+    </header>
+
+    <div class="leben-grid">
+      <!-- Wohnen -->
+      <a href="#wohnen" class="leben-card reveal d1">
+        <div class="leben-card-bg" style="background: linear-gradient(135deg, #0f2a44 0%, #1a3a5c 100%);"></div>
+        <div class="leben-card-overlay"></div>
+        <div class="hex-pattern" style="opacity:.15; border-radius:var(--r-xl);"></div>
+        <div class="leben-card-content">
+          <div class="leben-card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>
+            </svg>
+          </div>
+          <h3 class="leben-card-title">Wohnen</h3>
+          <p class="leben-card-desc">Bezahlbar, modern, lebenswert</p>
+        </div>
+      </a>
+
+      <!-- Freizeit -->
+      <a href="#freizeit" class="leben-card reveal d2">
+        <div class="leben-card-bg" style="background: linear-gradient(135deg, #0d2035 0%, #1a3a5c 100%);"></div>
+        <div class="leben-card-overlay"></div>
+        <div class="hex-pattern" style="opacity:.15; border-radius:var(--r-xl);"></div>
+        <div class="leben-card-content">
+          <div class="leben-card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 17l9-9 9 9"/><path d="M9 17V8"/>
+            </svg>
+          </div>
+          <h3 class="leben-card-title">Freizeit</h3>
+          <p class="leben-card-desc">Natur, Kultur und Stadtleben</p>
+        </div>
+      </a>
+
+      <!-- Mobilität -->
+      <a href="#mobilitaet" class="leben-card reveal d3">
+        <div class="leben-card-bg" style="background: linear-gradient(135deg, #0a1e30 0%, #163354 100%);"></div>
+        <div class="leben-card-overlay"></div>
+        <div class="hex-pattern" style="opacity:.15; border-radius:var(--r-xl);"></div>
+        <div class="leben-card-content">
+          <div class="leben-card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/>
+            </svg>
+          </div>
+          <h3 class="leben-card-title">Mobilität</h3>
+          <p class="leben-card-desc">Gut vernetzt, nah an allem</p>
+        </div>
+      </a>
+
+      <!-- Familie -->
+      <a href="#familie" class="leben-card reveal d4">
+        <div class="leben-card-bg" style="background: linear-gradient(135deg, #0e1e32 0%, #1a3a5c 100%);"></div>
+        <div class="leben-card-overlay"></div>
+        <div class="hex-pattern" style="opacity:.15; border-radius:var(--r-xl);"></div>
+        <div class="leben-card-content">
+          <div class="leben-card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <h3 class="leben-card-title">Familie</h3>
+          <p class="leben-card-desc">Kinder, Bildung, Gemeinschaft</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WOHNEN ===== -->
+<section class="section section--dark" id="wohnen">
+  <div class="hex-pattern" style="opacity:.3;"></div>
+  <div class="container">
+    <div class="feature-row">
+      <div class="feature-text reveal-l">
+        <p class="section-label">Wohnen in Freiberg</p>
+        <h2 class="feature-title">Bezahlbar.<br>Modern. Lebenswert.</h2>
+        <p class="feature-desc">
+          Im Vergleich zu Dresden, Leipzig oder Chemnitz bietet Freiberg deutlich
+          günstigere Miet- und Kaufpreise bei gleichzeitig hoher Wohnqualität.
+          Ob Studentenwohnung, Familienwohnhaus oder modernes Apartment – hier
+          findet jeder das Passende.
+        </p>
+        <ul class="feature-list">
+          <li>Durchschnittliche Miete deutlich unter Sachsens Großstädten</li>
+          <li>Attraktive Neubaugebiete und sanierte Altbauten</li>
+          <li>Studentenwohnheime und WG-Zimmer in zentraler Lage</li>
+          <li>Ruhige Wohngebiete am Stadtrand mit Naturnähe</li>
+          <li>Förderprogramme für Familien beim Eigenheimkauf</li>
+        </ul>
+        <a href="#" class="btn btn-gold-outline" style="margin-top:.5rem;">
+          Wohnangebote entdecken
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+      <div class="feature-visual reveal-r">
+        <div class="img-placeholder">BILDPLATZHALTER</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FREIZEIT ===== -->
+<section class="section" id="freizeit">
+  <div class="container">
+    <div class="feature-row reversed">
+      <div class="feature-text reveal-r">
+        <p class="section-label">Freizeit & Kultur</p>
+        <h2 class="feature-title">Stadt und Natur –<br>beides in Reichweite</h2>
+        <p class="feature-desc">
+          Freiberg überrascht: Als Silberbergstadt bietet sie ein reges Kulturleben
+          mit Museen, Konzerten und historischem Stadtfest. Gleichzeitig liegt das
+          Erzgebirge – mit Wanderwegen, Skigebieten und Erholungslandschaften –
+          direkt vor der Haustür.
+        </p>
+        <ul class="feature-list">
+          <li>Dom zu Freiberg – eines der bedeutendsten Bauwerke Sachsens</li>
+          <li>Silberbergwerk „Reiche Zeche" – direkt auf dem Campus</li>
+          <li>Mineralienmuseum der TU Bergakademie</li>
+          <li>Erzgebirge: Wandern, Skifahren, Mountainbiken</li>
+          <li>Studentische Clubs, Theater und regionale Festivals</li>
+          <li>Freibad, Sporthallen und Sportvereine für jede Altersgruppe</li>
+        </ul>
+      </div>
+      <div class="feature-visual reveal-l">
+        <div class="img-placeholder">BILDPLATZHALTER</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MOBILITÄT ===== -->
+<section class="section section--dark" id="mobilitaet">
+  <div class="hex-pattern" style="opacity:.3;"></div>
+  <div class="container">
+    <div class="feature-row">
+      <div class="feature-text reveal-l">
+        <p class="section-label">Mobilität</p>
+        <h2 class="feature-title">Gut angebunden –<br>ohne Großstadtstress</h2>
+        <p class="feature-desc">
+          Freiberg liegt verkehrsgünstig im Dreieck der sächsischen Metropolen.
+          Mit dem Auto oder der Bahn sind Dresden, Chemnitz und Leipzig schnell
+          erreichbar – ohne selbst im Stau zu stehen.
+        </p>
+        <ul class="feature-list">
+          <li>Direktverbindung nach Dresden in 35–45 Minuten (Zug/Auto)</li>
+          <li>Chemnitz in 30 Minuten, Leipzig in 70 Minuten erreichbar</li>
+          <li>Flughafen Dresden International in ca. 50 Minuten</li>
+          <li>Lokales ÖPNV-Netz für die Innenstadt und Stadtteile</li>
+          <li>Gut ausgebautes Radwegenetz und Fahrradverleih</li>
+          <li>Elektromobilitäts-Pilotprojekte am Standort</li>
+        </ul>
+      </div>
+      <div class="feature-visual reveal-r">
+        <!-- Stilisierte Karten-Visualisierung -->
+        <div class="img-placeholder" style="position:relative; overflow:hidden;">
+          <!-- Abstrahierte Karte -->
+          <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="position:absolute; inset:0; width:100%; height:100%; opacity:.18;">
+            <!-- Straßenlinien -->
+            <line x1="0" y1="150" x2="400" y2="150" stroke="white" stroke-width="3"/>
+            <line x1="200" y1="0" x2="200" y2="300" stroke="white" stroke-width="2"/>
+            <line x1="0" y1="80" x2="400" y2="220" stroke="white" stroke-width="1.5" stroke-dasharray="8,6"/>
+            <line x1="0" y1="220" x2="400" y2="80" stroke="white" stroke-width="1.5" stroke-dasharray="8,6"/>
+            <!-- Städte-Punkte -->
+            <circle cx="200" cy="150" r="12" fill="#c8952a"/>
+            <circle cx="340" cy="70" r="7" fill="white" opacity=".6"/>
+            <circle cx="60" cy="240" r="6" fill="white" opacity=".5"/>
+            <circle cx="310" cy="230" r="6" fill="white" opacity=".5"/>
+            <!-- Labels -->
+            <text x="210" y="145" fill="#c8952a" font-size="11" font-weight="bold">Freiberg</text>
+            <text x="348" y="66" fill="white" font-size="9" opacity=".6">Dresden</text>
+            <text x="68" y="236" fill="white" font-size="9" opacity=".5">Leipzig</text>
+            <text x="318" y="226" fill="white" font-size="9" opacity=".5">Chemnitz</text>
+          </svg>
+          <span style="color:rgba(255,255,255,.1); font-size:.6rem; letter-spacing:.2em; position:relative;">KARTENPLATZHALTER</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAMILIE ===== -->
+<section class="section" id="familie">
+  <div class="container">
+    <div class="feature-row reversed">
+      <div class="feature-text reveal-r">
+        <p class="section-label">Familie & Bildung</p>
+        <h2 class="feature-title">Eine Stadt, in der<br>Familien aufblühen</h2>
+        <p class="feature-desc">
+          Freiberg bietet Familien alles, was zählt: sichere, lebendige Wohngebiete,
+          ein starkes Bildungssystem von der Kita bis zur Universität, bezahlbare
+          Freizeitmöglichkeiten und eine echte Gemeinschaft.
+        </p>
+        <ul class="feature-list">
+          <li>Breites Angebot an Kitas, Krippen und Tagespflege</li>
+          <li>Mehrere Grund- und weiterführende Schulen mit guten Abschlüssen</li>
+          <li>Jugendclubs, Sportvereine und Musikschulen</li>
+          <li>Familienfreundliche Stadtveranstaltungen ganzjährig</li>
+          <li>Beratungsstellen für zugezogene Familien und Neubürger</li>
+          <li>Bezahlbare Kita-Gebühren im sächsischen Vergleich</li>
+        </ul>
+        <a href="#" class="btn btn-gold-outline" style="margin-top:.5rem;">
+          Familienangebote erkunden
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+      <div class="feature-visual reveal-l">
+        <div class="img-placeholder">BILDPLATZHALTER</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ANKOMMEN IN FREIBERG ===== -->
+<section class="section section--dark">
+  <div class="hex-pattern" style="opacity:.3;"></div>
+  <div class="container">
+    <header style="text-align:center; max-width:580px; margin: 0 auto 5rem;">
+      <p class="section-label centered reveal" style="margin-bottom:1.25rem;">Neu in Freiberg</p>
+      <h2 style="font-size:clamp(2rem,3.5vw,2.75rem); color:#fff;" class="reveal d1">
+        Ankommen. Bleiben. Wohlfühlen.
+      </h2>
+    </header>
+
+    <div class="cards-grid reveal d2">
+      <div class="card">
+        <div class="card-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+          </svg>
+        </div>
+        <h3 class="card-title">Welcome Center</h3>
+        <p class="card-desc">
+          Neubürger und internationale Zugezogene finden im Welcome Center der Stadt
+          Anlaufstelle, Beratung und Vernetzungsmöglichkeiten für den Start.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+        </div>
+        <h3 class="card-title">International Community</h3>
+        <p class="card-desc">
+          Über 80 Nationen sind an der TUBAF vertreten. Internationale Netzwerke,
+          Sprachkurse und kulturelle Angebote erleichtern das Einleben.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+        </div>
+        <h3 class="card-title">Newsletter & Infos</h3>
+        <p class="card-desc">
+          Mit dem Freiberg-Newsletter bleiben Sie über Veranstaltungen, neue
+          Angebote und die Entwicklung der Science City stets informiert.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== STATS ===== -->
+<div class="stats-bar">
+  <div class="stats-grid">
+    <div class="stat-item reveal">
+      <div class="stat-number" data-target="42000" data-suffix="+">42.000+</div>
+      <div class="stat-label">Einwohner in Freiberg</div>
+    </div>
+    <div class="stat-item reveal d2">
+      <div class="stat-number" data-target="14000" data-suffix="+">14.000+</div>
+      <div class="stat-label">Studierende in der Stadt</div>
+    </div>
+    <div class="stat-item reveal d3">
+      <div class="stat-number" data-target="80" data-suffix="+">80+</div>
+      <div class="stat-label">Nationalitäten am Campus</div>
+    </div>
+    <div class="stat-item reveal d4">
+      <div class="stat-number" data-target="850" data-suffix=" Jahre">850 Jahre</div>
+      <div class="stat-label">Stadtgeschichte</div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== CTA ===== -->
+<div class="cta-band">
+  <div class="container">
+    <h2 class="reveal">Freiberg wartet auf Sie.</h2>
+    <p class="reveal d1">
+      Entdecken Sie eine Stadt, in der Wissenschaft und Lebensqualität keine
+      Gegensätze sind – sondern sich gegenseitig bereichern.
+    </p>
+    <div class="btn-group reveal d2">
+      <a href="wirtschaft.html" class="btn btn-primary">
+        Jetzt ansiedeln
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="wissenschaft.html" class="btn btn-outline">Zur Wissenschaft</a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand-name">Freiberg Science City</p>
+        <span class="footer-brand-tag">Innovation aus Tradition</span>
+        <p class="footer-brand-desc">Freiberg verbindet seit Jahrhunderten Wissenschaft, Wirtschaft und Lebensqualität zu einem einzigartigen Standort im Herzen Sachsens.</p>
+      </div>
+      <div>
+        <p class="footer-col-head">Navigation</p>
+        <ul class="footer-links">
+          <li><a href="vision.html">Vision</a></li>
+          <li><a href="wissenschaft.html">Wissenschaft</a></li>
+          <li><a href="wirtschaft.html">Wirtschaft</a></li>
+          <li><a href="leben.html">Leben</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-col-head">Leben in Freiberg</p>
+        <ul class="footer-links">
+          <li><a href="#wohnen">Wohnen</a></li>
+          <li><a href="#freizeit">Freizeit</a></li>
+          <li><a href="#mobilitaet">Mobilität</a></li>
+          <li><a href="#familie">Familie</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-col-head">Rechtliches</p>
+        <ul class="footer-links">
+          <li><a href="#">Impressum</a></li>
+          <li><a href="#">Datenschutz</a></li>
+          <li><a href="#">Kontakt</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 Freiberg Science City. Alle Rechte vorbehalten.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="LinkedIn">in</a>
+        <a href="#" aria-label="X / Twitter">𝕏</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
